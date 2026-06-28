@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "codensa"
+version = "1.0.0"
+description = "Codensa — condenses your codebase into token-efficient context for AI coding assistants"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Bytewise Pty Ltd" }]
+
+dependencies = [
+    "fastmcp>=2.0",
+    "networkx>=3.2",
+    "chromadb>=0.5",
+    "tiktoken>=0.7",
+    "gitpython>=3.1",
+    "anthropic>=0.30",
+]
+
+[project.scripts]
+codensa = "main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.setuptools.package-dir]
+"" = "."
