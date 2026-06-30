@@ -1,5 +1,7 @@
 # codensa
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 > **GraphRAG-powered project knowledge for AI coding assistants — zero manual file reading, maximum token savings.**
 
 Drop this into any project and your AI coding tool (Claude Code, Cursor, Codex) automatically understands the entire codebase on first use — without you asking it to read files one by one.
@@ -217,3 +219,9 @@ The index is auto-rebuilt when files change — no need to commit it.
 - Python 3.11+
 - `fastmcp`, `networkx`, `tiktoken`, `scikit-learn`
 - No GPU, no model downloads, no API keys needed for indexing
+
+---
+
+## License
+
+[MIT](LICENSE) © 2026 Afroz Khan
